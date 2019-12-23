@@ -1,10 +1,10 @@
 
 # Deathmatch
-ar_baggage
-ar_dizzy
-ar_lunacy
-ar_monastery
-ar_shoots
+* ar_baggage
+* ar_dizzy
+* ar_lunacy
+* ar_monastery
+* ar_shoots
 coop_kasbah /unklar
 cs_agency
 cs_assault
