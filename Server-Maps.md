@@ -7,10 +7,10 @@
 * ar_shoots
 
 ## Geisel
-cs_agency
-cs_assault
-cs_italy
-cs_office
+* cs_agency
+* cs_assault
+* cs_italy
+* cs_office
 ## Bomb
 de_bank
 de_breach
