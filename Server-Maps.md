@@ -14,6 +14,7 @@
 * cs_assault
 * cs_italy
 * cs_office
+* cs_militia
 
 * dz_junglety
 ## Bomb
