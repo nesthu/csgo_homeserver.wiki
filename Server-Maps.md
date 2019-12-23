@@ -5,7 +5,8 @@
 * ar_lunacy
 * ar_monastery
 * ar_shoots
-coop_kasbah /unklar
+
+## Geisel
 cs_agency
 cs_assault
 cs_italy
@@ -36,3 +37,5 @@ dz_sirocco
 gd_cbble
 gd_rialto
 training1
+
+coop_kasbah /unklar
