@@ -7,5 +7,5 @@ login as user **minecraft**
 ## Server wieder neu starten
 `~/csgo_server/./srcds_run -game csgo -console -usercon +game_type 0 +game_mode 0 +mapgroup mg_schiessbude +map de_cache`
 
-##Screen Hilfe
+## Screen Hilfe
 https://wiki.ubuntuusers.de/Screen/
