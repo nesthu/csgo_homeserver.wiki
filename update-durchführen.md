@@ -1,6 +1,7 @@
 ## Update durchführen
 
 login as user **minecraft**
+`ssh minecraft@192.168.178.39`
 
 `~/steamcmd/./steamcmd.sh +login anonymous +force_install_dir ../csgo_server/ +app_update 740 +quit`
 
